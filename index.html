@@ -3,19 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>عين 3EEN — خدماتنا</title>
-<meta name="description" content="عين 3EEN للمراجعة والحسابات: مسك الدفاتر، ضريبة القيمة المضافة والزكاة، القوائم المالية وفق IFRS، واستشارات محاسبية للشركات في السعودية.">
+<title>عين 3EEN — للمراجعة والحسابات</title>
+<meta name="description" content="عين 3EEN للمراجعة والحسابات: مسك الدفاتر، مطابقة البنوك، مراجعة الفواتير والقيود، القوائم المالية، وتجهيز إقرار ضريبة القيمة المضافة. أسعار ثابتة لكل مهمة وباقة شاملة.">
 <meta name="theme-color" content="#2f3237">
 <link rel="canonical" href="https://ammar-anbara.github.io/3een-website/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="عين 3EEN — خدمات المراجعة والحسابات">
-<meta property="og:description" content="مسك دفاتر، ضرائب وزكاة، قوائم مالية، وباقات أسعار واضحة.">
+<meta property="og:title" content="عين 3EEN — حساباتك بعين أمينة">
+<meta property="og:description" content="خدمات محاسبية عن بعد بأسعار ثابتة لكل مهمة، وباقة شاملة تبدأ من 2,700 ريال بالشهر.">
 <meta property="og:url" content="https://ammar-anbara.github.io/3een-website/">
 <meta property="og:locale" content="ar_SA">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+.view>.bnd:first-child{margin-top:8px}
+.hello{background:var(--bg2);border:1px solid var(--line);border-inline-start:4px solid var(--y);border-radius:14px;padding:18px 22px;margin-bottom:22px}
+.hello b{color:var(--y);font-size:19px}.hello p{margin:6px 0 0;color:var(--ink)}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+.svc div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:36px 1fr;gap:4px 12px}
+.svc i{font-style:normal;grid-row:span 2;width:34px;height:34px;border-radius:50%;background:var(--y);color:#26282c;font-weight:800;display:grid;place-items:center}
+.svc h3{margin:0;font-size:16.5px}.svc p{margin:0;color:var(--mute);font-size:14.5px}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+@media(max-width:700px){.vals{grid-template-columns:minmax(0,1fr)}}
+.vals div{background:var(--y2);border-inline-start:4px solid var(--y);border-radius:10px;padding:12px 16px}
+.vals b{color:var(--y)}.vals p{margin:2px 0 0;font-size:14.5px}
+.calc td.c{width:44px}.calc input{width:20px;height:20px;accent-color:#f5c518;cursor:pointer}
+.calc td small,.one td small{color:var(--mute);font-size:12.5px}
+.calc td.p,.one td.p{font-weight:700;white-space:nowrap}
+.calc tr.sel td{background:rgba(245,197,24,.08)}
+.sum{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:var(--y);color:#26282c;border-radius:14px;padding:14px 20px;margin-top:12px;font-weight:700}
+.sum .big{font-size:28px;font-weight:800;white-space:nowrap}
+.hint{font-size:14px;color:var(--mute);margin:8px 0 0}
+.hint.go{color:var(--y);font-weight:700}
+h2.sec.mt{margin-top:30px}
+.bnd{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.bnd h3{margin:0 0 10px;color:var(--y);font-size:20px}
+.bnd ul{columns:2;margin:0;padding-inline-start:20px}
+@media(max-width:600px){.bnd ul{columns:1}}
+.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+@media(max-width:640px){.offer{grid-template-columns:minmax(0,1fr)}}
+.offer>div{border-radius:16px;padding:22px;text-align:center;position:relative;border:1px solid var(--line);background:var(--bg2)}
+.offer>div.best{background:var(--y);color:#26282c;border-color:var(--y)}
+.offer h4{margin:0 0 6px;font-size:18px}
+.offer s{opacity:.7;font-size:15px}
+.offer .big{font-size:clamp(38px,5vw,50px);font-weight:800;line-height:1.1;white-space:nowrap}
+.offer .big small{font-size:15px;font-weight:700}
+.offer .save{display:inline-block;background:#26282c;color:#f5c518;border-radius:999px;padding:1px 14px;font-weight:700;font-size:14px;margin-top:6px}
+.offer .tag{position:absolute;top:-12px;inset-inline-start:50%;transform:translateX(50%);background:#26282c;color:#f5c518;border-radius:999px;padding:1px 14px;font-size:13px;font-weight:700}
+.offer p{margin:10px 0 0;font-size:14.5px}
+.gift{border:2px dashed var(--y);border-radius:16px;padding:16px 20px;margin-top:16px}
+.gift b{color:var(--y);font-size:17px}.gift p{margin:4px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:10px}
+@media(max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.steps div{text-align:center;font-size:14.5px}
+.steps i{font-style:normal;display:grid;place-items:center;width:42px;height:42px;margin:0 auto 6px;border-radius:50%;background:var(--y);color:#26282c;font-weight:800;font-size:18px}
+.terms{margin:0;padding-inline-start:20px;color:var(--mute);font-size:14.5px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.cta a{background:var(--y);color:#26282c;font-weight:700;text-decoration:none;border-radius:10px;padding:10px 22px;min-height:44px;display:flex;align-items:center}
+.cta a.o{background:transparent;color:var(--ink);border:1px solid var(--line)}
+</style>
 </head>
 <body>
 <header>
@@ -23,7 +72,7 @@
   <div class="hd">
    <div>
     <h1 id="ttl">خدماتنا</h1>
-    <p id="sub">حلول محاسبية وضريبية متكاملة للشركات المحلية والأجنبية في المملكة العربية السعودية</p>
+    <p id="sub">حساباتك بعين أمينة.. ونخدمك من عيوننا</p>
    </div>
    <a class="logo" href="#services" aria-label="عين للمراجعة والحسابات">
     <svg width="58" height="58" viewBox="0 0 60 60" aria-hidden="true">
@@ -36,57 +85,71 @@
   </div>
   <nav id="nav">
    <a href="#services" data-v="services">الخدمات</a>
-   <a href="#pricing" data-v="pricing">مسك الدفاتر</a>
-   <a href="#compare" data-v="compare">قارن</a>
-   <a href="#about" data-v="about">حول</a>
+   <a href="#pricing" data-v="pricing">الأسعار</a>
+   <a href="#bundle" data-v="bundle">الباقة الشاملة</a>
+   <a href="#contact" data-v="contact">تواصل معنا</a>
   </nav>
  </div>
 </header>
 <main class="wrap">
 
 <section class="view" id="v-services">
- <h2 class="sec">خدمات للشركات المحلية</h2>
- <div class="grid2" id="local"></div>
- <h2 class="sec" style="margin-top:30px">خدمات للشركات الأجنبية في المملكة العربية السعودية</h2>
- <p class="intro">ندعم الشركات الأجنبية والكيانات التابعة للمجموعات الدولية العاملة في المملكة بخدمات محاسبية ومالية تحقق الامتثال المحلي وتتوافق مع متطلبات المكتب الرئيسي.</p>
- <div class="grid2" id="foreign"></div>
- <div class="closing">نعمل كذراعك المالي المحلي لضمان استقرار عملياتك وامتثالها الكامل داخل المملكة العربية السعودية.</div>
+ <div class="hello"><b>حيّاك الله،</b><p>يسعدنا في <b style="font-size:inherit">عين</b> نكون شريكك في ترتيب حسابات منشأتك. نعرف إن وقتك ثمين، عشان كذا نتولى عنك الحسابات من الألف للياء، وأنت تتفرغ لشغلك. وأي شي تحتاجه في حساباتك.. أبشر، على راسي.</p></div>
+ <h2 class="sec">وش نقدم لك؟</h2>
+ <div class="svc" id="svc"></div>
+ <div class="vals">
+  <div><b>سرية تامة</b><p>بيانات منشأتك أمانة، وما تطلع لأي أحد.</p></div>
+  <div><b>التزام بالمواعيد</b><p>تقاريرك توصلك في وقتها كل شهر.</p></div>
+  <div><b>تسعير واضح</b><p>سعر ثابت لكل مهمة، بدون مفاجآت.</p></div>
+ </div>
 </section>
+
 <section class="view" id="v-pricing">
- <h2 class="sec">أسعار باقات مسك الدفاتر</h2>
- <p class="intro">اختر طريقة الدفع — تتحدث الأسعار في كل الباقات.</p>
- <div class="toggle" id="tog"></div>
- <div class="plans" id="plans"></div>
- <div class="inc">
-  <h3>ماذا تتضمن حزمة الإشراف المحاسبي؟</h3>
-  <div class="incg">
-   <div><h4>الإشراف والمراجعة المحاسبية</h4><ul><li>الإشراف المحاسبي ومراجعة الأعمال المالية</li><li>مراجعة القيود والتصنيفات المحاسبية</li><li>التسويات الشهرية وإقفال الحسابات</li><li>حساب الإهلاك والمخصصات</li><li>حساب مخصص مكافأة نهاية الخدمة</li></ul></div>
-   <div><h4>مراجعة الحسابات والامتثال</h4><ul><li>مراجعة حسابات القبض والدفع</li><li>مراجعة الحسابات البنكية وتسوياتها</li><li>مراجعة الالتزام الضريبي والزكوي</li><li>مراجعة القوائم والتقارير المالية</li></ul></div>
-   <div><h4>الإشراف والدعم الاستشاري</h4><ul><li>التدقيق الداخلي</li><li>لوحة مؤشرات الأداء الرئيسية</li><li>اجتماع مالي شهري لمناقشة النتائج والتوصيات</li><li>الدعم الفني والاستشاري للمحاسب الداخلي</li></ul></div>
-  </div>
-  <div class="gain"><span>جودة أعلى في العمل المحاسبي</span><span>أخطاء ومخاطر مالية أقل</span><span>تقارير جاهزة في موعدها</span><span>قرارات مبنية على أرقام دقيقة</span></div>
- </div>
- <p class="how">كيف تقرأ السعر: الرقم الكبير هو التكلفة الشهرية الفعلية بعد الخصم، و«الدفع» هو المبلغ الذي يُسدَّد كل مرة. كلما طالت مدة السداد زاد الخصم وقلّت التكلفة الشهرية.</p>
+ <h2 class="sec">المهام الشهرية</h2>
+ <p class="intro">تبي خدمة وحدة بس؟ ولا يهمك. كل مهمة لها سعر ثابت مهما كان عدد العمليات. علّم على المهام اللي تحتاجها ويطلع لك الإجمالي.</p>
+ <div class="toggle" id="per"></div>
+ <div class="tbl"><table class="calc"><thead><tr><th class="c"></th><th>المهمة</th><th>شهري</th><th>ربع سنوي (3 شهور)</th></tr></thead><tbody id="mt"></tbody></table></div>
+ <div class="sum"><span id="cnt">اختار مهمة أو أكثر</span><span class="big" id="tot">0 ريال</span></div>
+ <p class="hint" id="hint">مطابقة البنوك تشمل حسابين بنكيين، وكل حساب بنكي إضافي بتكلفة 200 ريال شهريًا. جميع الأسعار بالريال السعودي.</p>
+ <h2 class="sec mt">مهام بتنفيذ مستقل</h2>
+ <div class="tbl"><table class="one"><thead><tr><th>المهمة</th><th>السعر</th></tr></thead><tbody id="ot"></tbody></table></div>
 </section>
-<section class="view" id="v-compare">
- <h2 class="sec">مقارنة تفصيلية — 30 خدمة</h2>
- <p class="intro">ما تشمله كل باقة، بندًا بندًا.</p>
- <div class="tbl"><table><thead><tr><th>الخدمة</th><th>البداية</th><th>النمو</th><th>الأعمال</th></tr></thead><tbody id="cmp"></tbody></table></div>
- <div class="sup"><b>وحزمة الإشراف المحاسبي؟</b> هي خدمة إشراف ومراجعة على عمل المحاسب الداخلي لديك، وليست مسك دفاتر كاملًا — تفاصيلها في تبويب «مسك الدفاتر».</div>
-</section>
-<section class="view" id="v-about">
- <h2 class="sec">عن عين 3EEN</h2>
- <p class="intro">«عين» مكتب للمراجعة والحسابات يقدّم خدماته عن بُعد للشركات في السوق السعودي: مسك دفاتر منتظم، والتزام ضريبي وزكوي، وتقارير تساعد الإدارة على القرار.</p>
- <div class="about">
-  <div><h3>دقة</h3><p>قيود وتسويات شهرية مُراجعة، وإقفال منتظم للحسابات.</p></div>
-  <div><h3>امتثال</h3><p>متابعة متطلبات زاتكا والفوترة الإلكترونية ومواعيد الإقرارات.</p></div>
-  <div><h3>وضوح</h3><p>تقارير مفهومة واجتماع مالي شهري لمناقشة النتائج.</p></div>
+
+<section class="view" id="v-bundle">
+ <div class="bnd">
+  <h3>كل حساباتك علينا</h3>
+  <ul id="inc"></ul>
  </div>
+ <div class="offer">
+  <div><h4>اشتراك شهري</h4><s>3,650 ريال</s><div class="big">2,900 <small>ريال/شهر</small></div><span class="save">وفّر 21%</span></div>
+  <div class="best"><span class="tag">الأوفر لك</span><h4>اشتراك ربع سنوي</h4><s>10,950 ريال</s><div class="big">8,100 <small>ريال/3 شهور</small></div><span class="save">وفّر 26%</span><p>يعني <b>2,700 ريال</b> بالشهر + <b>تقرير الربحية هدية</b> بقيمة 1,500 ريال</p></div>
+ </div>
+ <p class="hint">الباقة تشمل حسابين بنكيين، وكل حساب بنكي إضافي بتكلفة 200 ريال شهريًا.</p>
+ <div class="gift"><b>هدية البداية: فحص مجاني لحسابات شهر كامل</b><p>نراجع لك حسابات شهر واحد مجانًا، ونرسل لك تقرير بالملاحظات قبل أي اتفاق. تشوف شغلنا بعينك، وبعدها تقرر براحتك.</p></div>
+ <h2 class="sec mt">كيف نبدأ؟</h2>
+ <div class="steps">
+  <div><i>1</i>مكالمة قصيرة 15 دقيقة نفهم فيها احتياجك</div>
+  <div><i>2</i>فحص مجاني لحسابات شهر</div>
+  <div><i>3</i>نرسل لك عرض السعر النهائي والاتفاق</div>
+  <div><i>4</i>نبدأ الشغل، وتوصلك التقارير كل شهر</div>
+ </div>
+ <h2 class="sec mt">الشروط</h2>
+ <ul class="terms">
+  <li>الاشتراك الشهري: الدفع مقدّم أول كل شهر. الربع سنوي: المبلغ كامل مقدّم، أو نصه مقدّم والباقي أول الشهر الثاني.</li>
+  <li>نطاق كل مهمة يُحدَّد في الاتفاق، وأي مهمة إضافية تُسعَّر بشكل مستقل.</li>
+  <li>الخدمات تُقدَّم عن بُعد على نظامكم المحاسبي، مع الالتزام الكامل بسرية البيانات.</li>
+  <li>المراجعة المقدّمة مراجعة داخلية، ولا تشمل اعتماد القوائم المالية من محاسب قانوني.</li>
+ </ul>
+</section>
+
+<section class="view" id="v-contact">
+ <h2 class="sec">جاهزين لخدمتك.. تواصل معنا</h2>
+ <p class="intro">عمار بن ياسر — عين للمراجعة والحسابات. كلّمنا واحجز مكالمة الـ 15 دقيقة والفحص المجاني لحسابات شهر.</p>
  <div class="contact">واتساب: <span>+20 122 555 0463</span><br>البريد: <span>ammar.y.anbara@gmail.com</span></div>
+ <div class="cta"><a href="https://wa.me/201225550463">راسلنا على واتساب</a><a class="o" href="mailto:ammar.y.anbara@gmail.com">أرسل إيميل</a></div>
 </section>
 </main>
 <div class="fab"><a class="w" href="https://wa.me/201225550463">واتساب</a><a class="m" href="mailto:ammar.y.anbara@gmail.com">راسلنا</a></div>
-
 <script src="assets/app.js" defer></script>
 </body>
 </html>
